@@ -74,6 +74,10 @@ wolframscript -file <script>.wls    # from this folder
 | `verify_adiabatic_raw.py` | refits the adiabatic slopes from the raw NPZ data (not tracked: on a fresh clone run `ThakurtaMetric/fig_phi_validation_corrected.py` first) | `tab:adiab-valid` | partial: not a check of the whole pipeline, nor an automatic comparison with the printed table |
 | `verify_independent_rederivation.py` (SymPy) and `verify_independent_rederivation.wls` (Wolfram Language, written separately; neither imports the other) | re-derived from the printed equations: the quartic `Q_2` and the marginal factorisation; the exterior separatrix digits and spin scan; the optical-curvature coefficients; the conformal transfer map; the marginal rates and action identities (Props. 3.1–3.2, section 2.2, Paper I Vaidya) | several | full for the listed identities; section D of the `.wls` is the Riemannian assembly, not the tension |
 
+The [quadratic conformal-profile benchmark](quadratic_profile/README.md) provides
+a sampled, fixed-launch comparison against the canonical flow for both clock branches.
+It accompanies the “Quadratic conformal profile” section of the Annals of Physics manuscript.
+
 ## Fixed-endpoint no-inversion
 
 | Script | Claims | Manuscript | Coverage |

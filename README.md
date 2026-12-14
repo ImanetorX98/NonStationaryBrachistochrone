@@ -22,6 +22,7 @@ Zenodo record lists the DOI of every individual version.
   and [`NonStationaryMetrics/paper2/verification/README.md`](NonStationaryMetrics/paper2/verification/README.md)
   — claim-by-claim verification maps: where each result appears in the manuscript and
   which script reproduces it.
+- [Quadratic conformal-profile benchmark](NonStationaryMetrics/paper2/verification/quadratic_profile/README.md) — script, reference CSV and instructions for reproducing the Paper II figure.
 - [`NonStationaryMetrics/Fonti/README.md`](NonStationaryMetrics/Fonti/README.md) — the
   bibliographic audit.
 
@@ -32,7 +33,7 @@ Zenodo record lists the DOI of every individual version.
 | `NonStationaryMetrics/` | The non-stationary study: both manuscripts, all verification and figure scripts. |
 | `KerrScripts/` | Stationary-Kerr base used by Paper II: separatrix closed forms (Weierstrass), genus-2 periods and theta functions (SageMath), fixed-endpoint boundary-value problems, colour maps and figures. |
 
-Generated binaries (figures, PDFs, raw data) are not tracked; the scripts regenerate them.
+The scripts regenerate the figures and raw numerical outputs. The quadratic-profile benchmark includes a small reference CSV.
 
 ## Licence and citation
 
